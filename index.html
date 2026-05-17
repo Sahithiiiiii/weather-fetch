@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <title>WEATHERINFO</title>
+    
+</head>
+<body>
+    <div class="logo">
+    <div class="logo-icon"><span>☁</span></div>
+    <div class="logo-text"><span>Weather</span>Info</div>
+    </div>
+    <section class="search-box">
+        <form>
+            <input 
+            type="text"
+            placeholder="Enter city "
+            id="input-text"
+            >
+            <button 
+            type="button"
+            id="searchbtn">🔍 Search</button>
+        </form>
+    </section>
+    <div class="hero-card">
+        <h2 id="place-ele" >Current Location</h2>
+        <p id="temperature-ele">temperature</p>
+        <p class="sub">Live weather data</p>
+    </div>
+    <div>
+    <div class="cards">
+    <div class="card">
+      <p class="label">💧 Humidity</p>
+      <p class="value" id="humidity-ele">--</p>
+      <p class="unit">percent %</p>
+    </div>
+    <div class="card">
+      <p class="label">💨 Wind speed</p>
+      <p class="value" id="windspeed-ele">--</p>
+      <p class="unit">km/h</p>
+    </div>
+    <div class="card">
+      <p class="label">🌡 Feels like</p>
+      <p class="value" id="feels-ele">--</p>
+      <p class="unit">°C</p>
+    </div>
+  </div>
+    </div>
+    
+    
+    <script src="script.js"></script>
+</body>
+</html>
